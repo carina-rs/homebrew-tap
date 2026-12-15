@@ -1,30 +1,30 @@
 # Homebrew formula template for Carina
 # This template is used by the release workflow to generate the actual formula.
-# Placeholders: 0.19.0, 0f20e99c3995587bd056d4f08735b3ad9d4869d59118d6b881889110b7d66346, 8e5ee7893e31188ea8cfd6b3e9e46be82c392f90e9a584781aab0e0c7cbd0e5e, 2a802366f50f6605c38042837c1b4f4316968fd845a444dde3df58e57f289429, 503df4ba8b4f96951142fd5e2ec9b4416f6826e428b44043e2cc6988c74fbb85
+# Placeholders: 0.20.0, 0a1762f4b685758d9a2039fe279e9b5b3bbe633bd4cbd1d6f4f64e69dc5383d6, b6ae91da9bcc1cdf4c29e762f912b4f9172481465fb00cb1d38be15f2946514a, ac0f599e79d1380c1701b9e2b720a136f8b6200282af3c2303291afe44d82af5, 966a6628f5a6e5a3b23049e0812992dc96de12340d709e5ea47c431e0b7336ac
 
 class Carina < Formula
   desc "A functional infrastructure management tool"
   homepage "https://github.com/carina-rs/carina"
-  version "0.19.0"
+  version "0.20.0"
   license "MIT"
 
   on_macos do
     if Hardware::CPU.arm?
-      url "https://github.com/carina-rs/carina/releases/download/v0.19.0/carina-0.19.0-macos-aarch64.tar.gz"
-      sha256 "0f20e99c3995587bd056d4f08735b3ad9d4869d59118d6b881889110b7d66346"
+      url "https://github.com/carina-rs/carina/releases/download/v0.20.0/carina-0.20.0-macos-aarch64.tar.gz"
+      sha256 "0a1762f4b685758d9a2039fe279e9b5b3bbe633bd4cbd1d6f4f64e69dc5383d6"
     else
-      url "https://github.com/carina-rs/carina/releases/download/v0.19.0/carina-0.19.0-macos-x86_64.tar.gz"
-      sha256 "8e5ee7893e31188ea8cfd6b3e9e46be82c392f90e9a584781aab0e0c7cbd0e5e"
+      url "https://github.com/carina-rs/carina/releases/download/v0.20.0/carina-0.20.0-macos-x86_64.tar.gz"
+      sha256 "b6ae91da9bcc1cdf4c29e762f912b4f9172481465fb00cb1d38be15f2946514a"
     end
   end
 
   on_linux do
     if Hardware::CPU.arm?
-      url "https://github.com/carina-rs/carina/releases/download/v0.19.0/carina-0.19.0-linux-aarch64.tar.gz"
-      sha256 "2a802366f50f6605c38042837c1b4f4316968fd845a444dde3df58e57f289429"
+      url "https://github.com/carina-rs/carina/releases/download/v0.20.0/carina-0.20.0-linux-aarch64.tar.gz"
+      sha256 "ac0f599e79d1380c1701b9e2b720a136f8b6200282af3c2303291afe44d82af5"
     else
-      url "https://github.com/carina-rs/carina/releases/download/v0.19.0/carina-0.19.0-linux-x86_64.tar.gz"
-      sha256 "503df4ba8b4f96951142fd5e2ec9b4416f6826e428b44043e2cc6988c74fbb85"
+      url "https://github.com/carina-rs/carina/releases/download/v0.20.0/carina-0.20.0-linux-x86_64.tar.gz"
+      sha256 "966a6628f5a6e5a3b23049e0812992dc96de12340d709e5ea47c431e0b7336ac"
     end
   end
 
